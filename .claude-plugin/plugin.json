@@ -1,0 +1,13 @@
+{
+  "name": "human-code",
+  "description": "Writes like YOU — learns your voice from writing samples and applies it to commits, PRs, docs, emails, and prose. Better than anti-slop: positive voice matching instead of banned-word lists.",
+  "version": "1.0.0",
+  "author": {
+    "name": "Steve Brewer"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
